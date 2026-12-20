@@ -2,6 +2,19 @@
 
 # 6×6 Chess Endgame AI Search Solver & Visualizer
 
+[![Download Android APK](https://img.shields.io/badge/Download-Android%20APK%20v1.1.0-0F766E?style=for-the-badge&logo=android)](https://github.com/kerilous1/chess-endgame-ai-solver/releases/latest)
+
+
+https://github.com/user-attachments/assets/8bf506f7-3b29-4865-8859-eca6dbe6b58c
+
+
+
+https://github.com/user-attachments/assets/35924de7-599b-4773-9fdf-d94aeb4edd2e
+
+
+https://github.com/user-attachments/assets/94733a40-cf68-4aef-84ae-e196a00934cb
+
+
 **A 100% offline Flutter & Pure Dart mobile/desktop application with a plug-and-play AI search engine for solving, visualizing, and benchmarking 6×6 chess endgames across 7 algorithms and all 4 AI search categories.**
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white)
@@ -20,9 +33,7 @@
 
 ### Live Demo Video
 
-> **GitHub Inline Video Embed:** Drag and drop `docs/media/app_demo.mp4` into the GitHub README editor to generate an inline player, or watch/download the full walkthrough directly below.
 
-- **Direct Demo File:** [`docs/media/app_demo.mp4`](./docs/media/app_demo.mp4)
 
 ### Application Screenshots
 
