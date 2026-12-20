@@ -8,13 +8,6 @@
 https://github.com/user-attachments/assets/8bf506f7-3b29-4865-8859-eca6dbe6b58c
 
 
-
-https://github.com/user-attachments/assets/35924de7-599b-4773-9fdf-d94aeb4edd2e
-
-
-https://github.com/user-attachments/assets/94733a40-cf68-4aef-84ae-e196a00934cb
-
-
 **A 100% offline Flutter & Pure Dart mobile/desktop application with a plug-and-play AI search engine for solving, visualizing, and benchmarking 6×6 chess endgames across 7 algorithms and all 4 AI search categories.**
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white)
